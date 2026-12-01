@@ -30,11 +30,13 @@ We design two degradation-aware alternating optimization algorithms that alterna
 If you find this work helpful for your research on SAGIN, VNF deployment, or SFC provisioning, please cite:
 
 ```bibtex
-@ARTICLE{sagin_vnf_2026,
-  author={[Your Name et al.]},
+@ARTICLE{11755963,
+  author={Zhang, Pengfei and Liu, Feng},
   journal={IEEE Internet of Things Journal}, 
   title={Joint Optimization of Parallel VNF Deployment and Traffic Allocation Under Load-Induced Service Degradation in SDN/NFV-Enabled Space–Air–Ground Integrated Networks}, 
   year={2026},
-  note={Early Access},
-  doi={10.1109/JIOT.2026.3748154}
-}
+  volume={},
+  number={},
+  pages={1-1},
+  keywords={Delays;Joining processes;Costing;Loading;Algorithms;Internet of Things;Degradation;Modeling;Optimization;Virtual links;Space-air-ground integrated networks;service function chains;VNF deployment;load-induced service degradation;traffic allocation},
+  doi={10.1109/JIOT.2026.3748154}}
