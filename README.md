@@ -1,5 +1,3 @@
-# SAGIN-Parallel-VNF-Deployment-IoTJ2026
-Official project page for IEEE IoT Journal (2026) paper: Joint Optimization of Parallel VNF Deployment and Traffic Allocation Under Load-Induced Service Degradation in SDN/NFV-Enabled Space–Air–Ground Integrated Networks (SAGIN).
 # Joint Optimization of Parallel VNF Deployment and Traffic Allocation Under Load-Induced Service Degradation in SDN/NFV-Enabled Space–Air–Ground Integrated Networks
 
 [![IEEE IoTJ](https://img.shields.io/badge/IEEE%20IoT%20Journal-Early%20Access-blue)](https://doi.org/10.1109/JIOT.2026.3748154)
