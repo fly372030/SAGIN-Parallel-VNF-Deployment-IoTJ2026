@@ -7,7 +7,7 @@ Official project page for the paper **"Joint Optimization of Parallel VNF Deploy
 
 ## Overview
 
-In SDN/NFV-enabled **Space–Air–Ground Integrated Networks (SAGINs)**, Service Function Chains (SFCs) are provisioned by sharing Virtual Network Function Instances (VNFIs) across multiple IoT services. However, existing joint VNF deployment and traffic allocation studies typically overlook **processing-load-induced service degradation**: as aggregate traffic increases, VNFI utilization rises, degrading its effective-service capability and increasing processing delay. To address this gap, we formulate a **mixed-integer nonconvex program (MINCP)** that minimizes total deployment cost subject to resource-capacity, effective-service, and end-to-end latency constraints, incorporating a degradation-aware load-service coupling model.
+In SDN/NFV-enabled **Space–Air–Ground Integrated Networks (SAGINs)**, Service Function Chains (SFCs) are provisioned by sharing Virtual Network Function Instances (VNFIs) across multiple IoT services. However, existing joint VNF deployment and traffic allocation studies typically overlook **processing-load-induced service degradation**: as aggregate traffic increases, VNFI utilization rises, degrading its effective-service capability and increasing processing delay. To address this gap, we formulate a **mixed-integer nonconvex program (MINP)** that minimizes total deployment cost subject to resource-capacity, effective-service, and end-to-end latency constraints, incorporating a degradation-aware load-service coupling model.
 
 ## Proposed Algorithms
 
